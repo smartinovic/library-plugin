@@ -40,3 +40,7 @@ should we watch tonight?" — or call a skill by name: `/library:librarian`.
 To disconnect: Account → Connected apps → Remove, on the library itself.
 
 Only readers invited to the library can sign in.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
